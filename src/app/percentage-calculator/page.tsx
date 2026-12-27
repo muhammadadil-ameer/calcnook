@@ -114,10 +114,11 @@ export default function PercentageCalculatorPage() {
 
           <h2>Where percentage calculations come up</h2>
           <p>
-            Percentages show up everywhere: working out a discount at checkout, calculating a tip, comparing exam or
-            test scores, tracking a pay raise, reading a sale price tag, or understanding how much a bill, salary or
-            investment grew or shrank between two periods. This calculator is built to handle all of those with the
-            same four tabs, so you don&apos;t need a separate tool for each one.
+            Percentages show up everywhere: figuring out a tip at a restaurant, working out sales tax or VAT on a
+            purchase, comparing exam or test scores, tracking a pay raise or salary increase, reading a discount on a
+            sale price tag, checking the interest on a loan or credit card balance, or understanding how much a bill,
+            paycheck or investment grew or shrank between two periods. This calculator is built to handle all of
+            those with the same four tabs, so you don&apos;t need a separate tool for each one.
           </p>
 
           <section>
