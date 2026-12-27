@@ -8,7 +8,7 @@ export const site = {
   clarityId: process.env.NEXT_PUBLIC_CLARITY_ID || "zzivby4j2a",
   googleVerification: process.env.NEXT_PUBLIC_GSC_VERIFICATION || "",
   /** IndexNow key; the matching file is public/<key>.txt. */
-  indexNowKey: "",
+  indexNowKey: "4ed4319b3f114d4ab2791c3c695c1b90",
   launchDate: "2026-12-27",
   description:
     "Free online percentage calculator — find a percent off a price, calculate a percentage increase or decrease, or work out what percent one number is of another. No signup, instant results, works on any device.",
