@@ -30,8 +30,10 @@ export default function Privacy() {
         <h2>Information collected automatically</h2>
         <p>
           Our hosting provider processes standard technical data (such as IP address, browser type, and requested
-          pages) to deliver the website and protect it from abuse. If we add analytics in the future, this page will
-          be updated to describe exactly what is collected.
+          pages) to deliver the website and protect it from abuse. We also use Google Analytics and Microsoft
+          Clarity to understand overall traffic and how visitors use the site (such as pages viewed, approximate
+          location, device type, and general interaction patterns like scrolling and clicks). These tools do not
+          receive the numbers you type into our calculators, and session recordings mask input fields by default.
         </p>
 
         <h2>Children</h2>
