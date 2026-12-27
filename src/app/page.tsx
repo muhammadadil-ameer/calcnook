@@ -4,11 +4,15 @@ import { FaqList, JsonLd, QuickAnswer, RelatedCalculators, SectionHeading } from
 import { BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
 import { absoluteUrl, site } from "@/lib/site";
 
+const TITLE = `Percentage Calculator – How It Works + Free Tool | ${site.name}`;
+const DESCRIPTION =
+  "A percentage calculator finds what percent one number is of another by dividing by the whole and multiplying by 100 — instant, free, no sign-up required.";
+
 export const metadata: Metadata = {
-  title: { absolute: `Free Percentage Calculator | ${site.name}` },
-  description: site.description,
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: { canonical: "/" },
-  openGraph: { title: `Free Percentage Calculator | ${site.name}`, description: site.description, url: "/" },
+  openGraph: { title: TITLE, description: DESCRIPTION, url: "/" },
 };
 
 const calculators = [
@@ -70,22 +74,46 @@ const faqs = [
 export default function HomePage() {
   return (
     <>
-      <section className="border-b border-line bg-gradient-to-b from-brand-50/60 to-white">
-        <div className="container-page flex flex-col items-center gap-6 py-16 text-center sm:py-20">
+      <section className="relative overflow-hidden border-b border-line bg-gradient-to-b from-brand-50/60 to-white">
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -top-24 -right-24 size-80 rounded-full bg-brand-200/40 blur-3xl"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-32 -left-24 size-80 rounded-full bg-brand-100/50 blur-3xl"
+        />
+        <div className="container-page relative flex flex-col items-center gap-6 py-16 text-center sm:py-20">
           <h1 className="max-w-2xl text-4xl font-extrabold tracking-tight text-ink sm:text-5xl">
-            Free, fast calculators for everyday math
+            Percentage Calculator — Find Any Percent Instantly
           </h1>
-          <p className="max-w-xl text-lg leading-relaxed text-muted">{site.tagline}</p>
+          <p className="max-w-xl text-lg leading-relaxed text-muted">
+            Type two numbers, get an instant percentage — a percent off, a percentage increase, or how much one
+            number is of another. Free, with no sign-up.
+          </p>
           <div className="max-w-2xl">
             <QuickAnswer>
-              CalcNook&apos;s free percentage calculator finds a percent off a price, a percentage increase or
-              decrease, what percent one number is of another, or the original whole number — all in one tool, with
-              no sign-up and instant results.
+              <strong className="font-semibold">How it works:</strong> a percentage calculator divides one number
+              by another and multiplies the result by 100. For example, to find 20% of 150, it calculates (20 ÷
+              100) × 150 = 30. CalcNook runs this instantly in your browser the moment you type.
             </QuickAnswer>
           </div>
-          <Link href="/percentage-calculator/" className="btn btn-primary min-h-12 px-6 text-base">
-            Try the Percentage Calculator
-          </Link>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Link href="/percentage-calculator/" className="btn btn-primary min-h-12 px-6 text-base">
+              Try the Percentage Calculator
+            </Link>
+          </div>
+          <ul className="flex flex-wrap items-center justify-center gap-2">
+            {["100% free", "No sign-up", "Runs in your browser", "Instant results"].map((badge) => (
+              <li
+                key={badge}
+                className="inline-flex items-center gap-1.5 rounded-full border border-brand-100 bg-white/80 px-3 py-1 text-xs font-medium text-brand-700 shadow-sm"
+              >
+                <CheckIcon width={13} height={13} />
+                {badge}
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -144,7 +172,7 @@ export default function HomePage() {
           "@type": "WebApplication",
           name: site.name,
           url: absoluteUrl("/"),
-          description: site.description,
+          description: DESCRIPTION,
           applicationCategory: "UtilitiesApplication",
           operatingSystem: "Any (web browser)",
           browserRequirements: "Requires JavaScript",

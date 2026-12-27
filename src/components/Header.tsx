@@ -11,10 +11,30 @@ export const navItems = [
 
 export function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2 font-bold tracking-tight text-ink">
-      <span aria-hidden="true" className="grid size-8 place-items-center rounded-lg bg-brand-600 text-sm font-extrabold text-white">
-        %
-      </span>
+    <Link href="/" className="group flex items-center gap-2.5 font-bold tracking-tight text-ink">
+      <svg
+        aria-hidden="true"
+        width="32"
+        height="32"
+        viewBox="0 0 128 128"
+        className="shrink-0 rounded-[9px] shadow-sm transition-transform group-hover:scale-105"
+      >
+        <defs>
+          <linearGradient id="hdr-logo-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stopColor="#10b981" />
+            <stop offset="1" stopColor="#047857" />
+          </linearGradient>
+          <linearGradient id="hdr-logo-sheen" x1="0" y1="0" x2="0" y2="128" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stopColor="#ffffff" stopOpacity="0.18" />
+            <stop offset="0.55" stopColor="#ffffff" stopOpacity="0" />
+          </linearGradient>
+        </defs>
+        <rect width="128" height="128" rx="28" fill="url(#hdr-logo-bg)" />
+        <rect width="128" height="128" rx="28" fill="url(#hdr-logo-sheen)" />
+        <circle cx="44" cy="44" r="14" fill="#fff" />
+        <circle cx="84" cy="84" r="14" fill="#fff" />
+        <path d="M92 36 36 92" stroke="#fff" strokeWidth="12" strokeLinecap="round" />
+      </svg>
       <span className="text-[17px]">{site.name}</span>
     </Link>
   );
