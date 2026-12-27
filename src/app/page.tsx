@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { RelatedCalculators } from "@/components/Blocks";
+import { FaqList, JsonLd, QuickAnswer, RelatedCalculators, SectionHeading } from "@/components/Blocks";
 import { BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
-import { site } from "@/lib/site";
+import { absoluteUrl, site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: `Free Percentage Calculator | ${site.name}` },
@@ -15,7 +15,7 @@ const calculators = [
   {
     href: "/percentage-calculator/",
     title: "Percentage Calculator",
-    text: "Find a percentage of a number, what percent one number is of another, the original whole number, or a percentage change.",
+    text: "Find a percent off a price, calculate a percentage increase or decrease for a raise or salary, work out what percent one number is of another, or find the original whole number.",
   },
 ];
 
@@ -23,6 +23,48 @@ const steps = [
   { icon: CheckIcon, title: "Pick a calculator", text: "Start with the percentage calculator — more tools are on the way." },
   { icon: BoltIcon, title: "Type your numbers", text: "No sign-up, no \"Calculate\" button — results update instantly." },
   { icon: SparkIcon, title: "Get your answer", text: "A clear, instant result, plus a plain-English explanation of the formula used." },
+];
+
+const useCases = [
+  {
+    title: "Percent off a price (discount)",
+    text: "Shopping a sale and want to know what a \"25% off\" tag actually knocks off the price? Enter the original price and the discount percentage to see the amount saved and the final price.",
+  },
+  {
+    title: "Percentage increase or decrease",
+    text: "Working out a pay raise, a salary increase, or how much a bill or investment grew or shrank? Enter the old and new values to get the percentage change instantly.",
+  },
+  {
+    title: "What percent one number is of another",
+    text: "Comparing a test score, a survey result, or any part-to-whole relationship? Enter both numbers to see what percentage one is of the other.",
+  },
+  {
+    title: "Find the original number",
+    text: "Know a percentage of a number but not the number itself? Enter the known value and the percentage to work backward to the original whole number.",
+  },
+];
+
+const faqs = [
+  {
+    q: "How do I find a percent off a price?",
+    a: "Multiply the original price by the discount percentage (as a decimal), then subtract that from the original price. For example, 25% off $80 is 0.25 × 80 = $20 off, so the final price is $60. Our percentage calculator does this instantly — just enter the price and the percentage.",
+  },
+  {
+    q: "How do I calculate a percentage increase for a raise or salary?",
+    a: "Subtract your old salary from your new salary, divide that by the old salary, then multiply by 100. For example, a raise from $50,000 to $54,000 is (4,000 ÷ 50,000) × 100 = 8%. Use the percentage increase/decrease tab on our calculator to work this out for any two numbers.",
+  },
+  {
+    q: "Is there a free online percentage calculator with no sign-up?",
+    a: "Yes — CalcNook's percentage calculator is completely free, requires no account or sign-up, and gives instant results as you type. It runs entirely in your browser, so there's nothing to install.",
+  },
+  {
+    q: "What's the difference between percentage change and percentage points?",
+    a: "Percentage change is a relative change expressed as a percentage of the original value (going from 20% to 25% is a 25% increase). A percentage point is an absolute difference between two percentages (going from 20% to 25% is a 5 percentage point increase). Mixing the two up is a common source of confusion in statistics and news reporting.",
+  },
+  {
+    q: "Does CalcNook store or share the numbers I enter?",
+    a: "No. Every calculation runs locally in your browser using JavaScript — the numbers you type are never uploaded to our server or shared with anyone.",
+  },
 ];
 
 export default function HomePage() {
@@ -34,6 +76,13 @@ export default function HomePage() {
             Free, fast calculators for everyday math
           </h1>
           <p className="max-w-xl text-lg leading-relaxed text-muted">{site.tagline}</p>
+          <div className="max-w-2xl">
+            <QuickAnswer>
+              CalcNook&apos;s free percentage calculator finds a percent off a price, a percentage increase or
+              decrease, what percent one number is of another, or the original whole number — all in one tool, with
+              no sign-up and instant results.
+            </QuickAnswer>
+          </div>
           <Link href="/percentage-calculator/" className="btn btn-primary min-h-12 px-6 text-base">
             Try the Percentage Calculator
           </Link>
@@ -59,6 +108,22 @@ export default function HomePage() {
           ))}
         </div>
 
+        <div className="mt-16">
+          <SectionHeading
+            title="Popular percentage calculations"
+            sub="Whatever number problem brought you here, it's probably one of these four — all handled by the same calculator."
+            id="popular-calculations"
+          />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {useCases.map((u) => (
+              <div key={u.title} className="card p-5">
+                <h3 className="font-semibold text-ink">{u.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-muted">{u.text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
         <div className="mt-16 flex items-start gap-3 rounded-2xl border border-line bg-surface p-5 text-sm leading-relaxed text-muted">
           <ShieldIcon width={20} height={20} className="mt-0.5 shrink-0 text-brand-600" />
           <p>
@@ -66,7 +131,28 @@ export default function HomePage() {
             sent to a server.
           </p>
         </div>
+
+        <div className="mt-16 mx-auto max-w-3xl">
+          <SectionHeading title="Frequently asked questions" id="faq" />
+          <FaqList faqs={faqs} />
+        </div>
       </div>
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "WebApplication",
+          name: site.name,
+          url: absoluteUrl("/"),
+          description: site.description,
+          applicationCategory: "UtilitiesApplication",
+          operatingSystem: "Any (web browser)",
+          browserRequirements: "Requires JavaScript",
+          isAccessibleForFree: true,
+          offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+          publisher: { "@id": `${site.url}/#organization` },
+        }}
+      />
     </>
   );
 }

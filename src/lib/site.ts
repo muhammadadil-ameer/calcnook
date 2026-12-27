@@ -1,6 +1,7 @@
 export const site = {
   name: "CalcNook",
-  tagline: "Free, fast calculators for the everyday math you actually need — starting with percentages.",
+  tagline:
+    "Free, fast calculators for the everyday math you actually need — find a percent off, a percentage increase, or what percent one number is of another, instantly.",
   url: (process.env.NEXT_PUBLIC_SITE_URL || "https://calcnook.org").replace(/\/$/, ""),
   email: "muhammadadilameer5@gmail.com",
   gaId: process.env.NEXT_PUBLIC_GA_ID || "G-T4158HM1DD",
@@ -10,7 +11,7 @@ export const site = {
   indexNowKey: "",
   launchDate: "2026-12-27",
   description:
-    "Free percentage calculator — find what percent a number is, calculate percentage change, and more. No signup, instant results, works on any device.",
+    "Free online percentage calculator — find a percent off a price, calculate a percentage increase or decrease, or work out what percent one number is of another. No signup, instant results, works on any device.",
 };
 
 export const author = {
