@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs, FaqList, JsonLd, QuickAnswer } from "@/components/Blocks";
-import { PercentageArt } from "@/components/BlogArt";
 import { getBlogPost } from "@/lib/blog";
 import { absoluteUrl, author, site } from "@/lib/site";
 
@@ -52,7 +52,14 @@ export default function Post() {
           </p>
 
           <div className="mb-8 overflow-hidden rounded-2xl">
-            <PercentageArt />
+            <Image
+              src={`/blog/${post.slug}.jpg`}
+              alt={post.title}
+              width={1600}
+              height={900}
+              priority
+              className="h-auto w-full"
+            />
           </div>
 
           <QuickAnswer>

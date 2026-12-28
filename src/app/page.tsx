@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { FaqList, JsonLd, QuickAnswer, RelatedCalculators, SectionHeading } from "@/components/Blocks";
-import { blogArt } from "@/components/BlogArt";
 import { ArrowRight, BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
 import { blogPosts } from "@/lib/blog";
 import { absoluteUrl, site } from "@/lib/site";
@@ -170,18 +170,21 @@ export default function HomePage() {
           />
           <div className="grid gap-4 sm:grid-cols-2">
             {blogPosts.map((post) => {
-              const Art = blogArt[post.slug];
               return (
                 <Link
                   key={post.slug}
                   href={`/blog/${post.slug}/`}
                   className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-[0_8px_24px_-12px_rgba(5,150,105,0.25)]"
                 >
-                  {Art && (
-                    <div className="overflow-hidden">
-                      <Art className="transition duration-300 group-hover:scale-[1.03]" />
-                    </div>
-                  )}
+                  <div className="relative aspect-video w-full overflow-hidden">
+                    <Image
+                      src={`/blog/${post.slug}.jpg`}
+                      alt=""
+                      fill
+                      sizes="(min-width: 640px) 50vw, 100vw"
+                      className="object-cover transition duration-300 group-hover:scale-[1.04]"
+                    />
+                  </div>
                   <div className="flex flex-1 flex-col p-5">
                     <span className="font-semibold text-ink">{post.title}</span>
                     <span className="mt-1.5 text-sm leading-relaxed text-muted">{post.excerpt}</span>
