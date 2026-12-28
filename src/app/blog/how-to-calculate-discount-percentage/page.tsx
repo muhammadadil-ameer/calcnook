@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs, FaqList, JsonLd, QuickAnswer } from "@/components/Blocks";
+import { DiscountArt } from "@/components/BlogArt";
 import { getBlogPost } from "@/lib/blog";
 import { absoluteUrl, author, site } from "@/lib/site";
 
@@ -49,6 +50,10 @@ export default function Post() {
           <p className="mb-6 text-sm text-muted">
             By {author.name}, {author.jobTitle} · Last updated {post.date}
           </p>
+
+          <div className="mb-8 overflow-hidden rounded-2xl">
+            <DiscountArt />
+          </div>
 
           <QuickAnswer>
             To calculate a discount, multiply the original price by the discount percentage (as a decimal), then

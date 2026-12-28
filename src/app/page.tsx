@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FaqList, JsonLd, QuickAnswer, RelatedCalculators, SectionHeading } from "@/components/Blocks";
+import { blogArt } from "@/components/BlogArt";
 import { ArrowRight, BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
 import { blogPosts } from "@/lib/blog";
 import { absoluteUrl, site } from "@/lib/site";
@@ -168,19 +169,29 @@ export default function HomePage() {
             id="blog"
           />
           <div className="grid gap-4 sm:grid-cols-2">
-            {blogPosts.map((post) => (
-              <Link
-                key={post.slug}
-                href={`/blog/${post.slug}/`}
-                className="card group flex flex-col p-5 transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-[0_8px_24px_-12px_rgba(5,150,105,0.25)]"
-              >
-                <span className="font-semibold text-ink">{post.title}</span>
-                <span className="mt-1.5 text-sm leading-relaxed text-muted">{post.excerpt}</span>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand-700">
-                  Read more <ArrowRight width={16} height={16} className="transition group-hover:translate-x-0.5" />
-                </span>
-              </Link>
-            ))}
+            {blogPosts.map((post) => {
+              const Art = blogArt[post.slug];
+              return (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}/`}
+                  className="card group flex flex-col overflow-hidden transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-[0_8px_24px_-12px_rgba(5,150,105,0.25)]"
+                >
+                  {Art && (
+                    <div className="overflow-hidden">
+                      <Art className="transition duration-300 group-hover:scale-[1.03]" />
+                    </div>
+                  )}
+                  <div className="flex flex-1 flex-col p-5">
+                    <span className="font-semibold text-ink">{post.title}</span>
+                    <span className="mt-1.5 text-sm leading-relaxed text-muted">{post.excerpt}</span>
+                    <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand-700">
+                      Read more <ArrowRight width={16} height={16} className="transition group-hover:translate-x-0.5" />
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
           <div className="mt-6 text-center">
             <Link href="/blog/" className="text-sm font-semibold text-brand-700 hover:underline">

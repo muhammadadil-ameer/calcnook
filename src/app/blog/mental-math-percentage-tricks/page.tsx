@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Breadcrumbs, FaqList, JsonLd, QuickAnswer } from "@/components/Blocks";
+import { MentalMathArt } from "@/components/BlogArt";
 import { getBlogPost } from "@/lib/blog";
 import { absoluteUrl, author, site } from "@/lib/site";
 
@@ -80,6 +81,10 @@ export default function Post() {
           <p className="mb-6 text-sm text-muted">
             By {author.name}, {author.jobTitle} · Last updated {post.date}
           </p>
+
+          <div className="mb-8 overflow-hidden rounded-2xl">
+            <MentalMathArt />
+          </div>
 
           <QuickAnswer>
             The fastest mental-math trick for percentages is to find 10% first (move the decimal point one place
