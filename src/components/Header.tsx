@@ -5,6 +5,7 @@ import { MobileMenu } from "./MobileMenu";
 export const navItems = [
   { href: "/", label: "Home" },
   { href: "/percentage-calculator/", label: "Percentage Calculator" },
+  { href: "/blog/", label: "Blog" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },
 ];

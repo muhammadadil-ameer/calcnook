@@ -1,0 +1,50 @@
+export interface BlogPost {
+  slug: string;
+  title: string;
+  description: string;
+  excerpt: string;
+  date: string;
+}
+
+export const blogPosts: BlogPost[] = [
+  {
+    slug: "how-to-calculate-percentage",
+    title: "How to Calculate a Percentage of a Number (With Easy Examples)",
+    description:
+      "Learn the simple formula for finding a percentage of a number, with step-by-step examples you can follow by hand or check instantly with a calculator.",
+    excerpt:
+      "The one formula behind every percentage-of-a-number question, explained with worked examples you can follow by hand.",
+    date: "2026-12-28",
+  },
+  {
+    slug: "how-to-calculate-percentage-increase-decrease",
+    title: "How to Calculate Percentage Increase or Decrease (Step by Step)",
+    description:
+      "A clear, step-by-step guide to calculating percentage increase and decrease — for pay raises, price changes, growth, and more — with worked examples.",
+    excerpt:
+      "The exact steps for working out how much something has grown or shrunk, in percentage terms, for raises, prices, and more.",
+    date: "2026-12-28",
+  },
+  {
+    slug: "how-to-calculate-discount-percentage",
+    title: "How to Calculate a Discount Percentage (Percent Off, Explained)",
+    description:
+      "Find out how much a sale actually saves you. Learn the formula for calculating percent off, final sale price, and how to spot the better deal.",
+    excerpt:
+      "What a \"30% off\" tag actually takes off the price, and how to work out the real final cost before you buy.",
+    date: "2026-12-28",
+  },
+  {
+    slug: "mental-math-percentage-tricks",
+    title: "7 Mental Math Tricks for Calculating Percentages in Your Head",
+    description:
+      "Seven quick, practical tricks for estimating and calculating percentages in your head — for tips, discounts, and everyday math — no calculator needed.",
+    excerpt:
+      "Seven quick tricks for working out tips, discounts, and everyday percentages in your head, fast.",
+    date: "2026-12-28",
+  },
+];
+
+export function getBlogPost(slug: string): BlogPost | undefined {
+  return blogPosts.find((p) => p.slug === slug);
+}

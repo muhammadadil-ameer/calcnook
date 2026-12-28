@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FaqList, JsonLd, QuickAnswer, RelatedCalculators, SectionHeading } from "@/components/Blocks";
-import { BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
+import { ArrowRight, BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
+import { blogPosts } from "@/lib/blog";
 import { absoluteUrl, site } from "@/lib/site";
 
 const TITLE = `Percentage Calculator – How It Works + Free Tool | ${site.name}`;
@@ -158,6 +159,34 @@ export default function HomePage() {
             Every calculator on {site.name} runs entirely in your browser. Nothing you type is uploaded, saved, or
             sent to a server.
           </p>
+        </div>
+
+        <div className="mt-16">
+          <SectionHeading
+            title="From the blog"
+            sub="Step-by-step guides for calculating percentages by hand, with worked examples."
+            id="blog"
+          />
+          <div className="grid gap-4 sm:grid-cols-2">
+            {blogPosts.map((post) => (
+              <Link
+                key={post.slug}
+                href={`/blog/${post.slug}/`}
+                className="card group flex flex-col p-5 transition hover:-translate-y-0.5 hover:border-brand-200 hover:shadow-[0_8px_24px_-12px_rgba(5,150,105,0.25)]"
+              >
+                <span className="font-semibold text-ink">{post.title}</span>
+                <span className="mt-1.5 text-sm leading-relaxed text-muted">{post.excerpt}</span>
+                <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-brand-700">
+                  Read more <ArrowRight width={16} height={16} className="transition group-hover:translate-x-0.5" />
+                </span>
+              </Link>
+            ))}
+          </div>
+          <div className="mt-6 text-center">
+            <Link href="/blog/" className="text-sm font-semibold text-brand-700 hover:underline">
+              View all posts →
+            </Link>
+          </div>
         </div>
 
         <div className="mt-16 mx-auto max-w-3xl">

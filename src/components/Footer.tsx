@@ -5,6 +5,7 @@ import { Logo } from "./Header";
 const calculators = [{ href: "/percentage-calculator/", label: "Percentage Calculator" }];
 
 const company = [
+  { href: "/blog/", label: "Blog" },
   { href: "/about/", label: "About" },
   { href: "/contact/", label: "Contact" },
 ];
