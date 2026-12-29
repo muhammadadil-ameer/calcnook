@@ -4,6 +4,8 @@ export interface BlogPost {
   description: string;
   excerpt: string;
   date: string;
+  /** File extension of the hero image at /blog/<slug>.<imageExt>. Defaults to "jpg". */
+  imageExt?: string;
 }
 
 export const blogPosts: BlogPost[] = [
@@ -43,8 +45,23 @@ export const blogPosts: BlogPost[] = [
       "Seven quick tricks for working out tips, discounts, and everyday percentages in your head, fast.",
     date: "2026-12-28",
   },
+  {
+    slug: "how-to-calculate-test-score-percentage",
+    title: "How to Calculate a Test Score or Grade as a Percentage",
+    description:
+      "Learn how to convert any test score, exam mark, or grade into a percentage — with worked examples for fractions, negative marking, and weighted grades.",
+    excerpt:
+      "How to turn \"38 out of 45\" into a percentage grade, step by step, with examples for weighted and curved scores too.",
+    date: "2026-12-29",
+    imageExt: "svg",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((p) => p.slug === slug);
+}
+
+/** The hero image path at /blog/<slug>.<ext>, defaulting to .jpg when imageExt is unset. */
+export function blogImageSrc(post: BlogPost): string {
+  return `/blog/${post.slug}.${post.imageExt ?? "jpg"}`;
 }

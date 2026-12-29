@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs } from "@/components/Blocks";
 import { ArrowRight } from "@/components/Icons";
-import { blogPosts } from "@/lib/blog";
+import { blogImageSrc, blogPosts } from "@/lib/blog";
 import { site } from "@/lib/site";
 
 const TITLE = `Blog – Percentage Tips & Guides | ${site.name}`;
@@ -39,7 +39,7 @@ export default function BlogIndexPage() {
             >
               <div className="relative aspect-video w-full overflow-hidden">
                 <Image
-                  src={`/blog/${post.slug}.jpg`}
+                  src={blogImageSrc(post)}
                   alt=""
                   fill
                   sizes="(min-width: 640px) 50vw, 100vw"

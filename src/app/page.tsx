@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FaqList, JsonLd, QuickAnswer, RelatedCalculators, SectionHeading } from "@/components/Blocks";
 import { ArrowRight, BoltIcon, CheckIcon, ShieldIcon, SparkIcon } from "@/components/Icons";
-import { blogPosts } from "@/lib/blog";
+import { blogImageSrc, blogPosts } from "@/lib/blog";
 import { absoluteUrl, site } from "@/lib/site";
 
 const TITLE = `Percentage Calculator – How It Works + Free Tool | ${site.name}`;
@@ -178,7 +178,7 @@ export default function HomePage() {
                 >
                   <div className="relative aspect-video w-full overflow-hidden">
                     <Image
-                      src={`/blog/${post.slug}.jpg`}
+                      src={blogImageSrc(post)}
                       alt=""
                       fill
                       sizes="(min-width: 640px) 50vw, 100vw"

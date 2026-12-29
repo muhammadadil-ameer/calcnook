@@ -111,6 +111,12 @@ export default function Post() {
             </div>
           ))}
 
+          <p>
+            Trick 5 above comes up constantly at the register — for the full discount formula and more worked
+            examples, see our guide to{" "}
+            <Link href="/blog/how-to-calculate-discount-percentage/">how to calculate a discount percentage</Link>.
+          </p>
+
           <h2>When to double-check with a calculator</h2>
           <p>
             These tricks are built for speed, not perfect precision — they&apos;re great for a quick estimate at a

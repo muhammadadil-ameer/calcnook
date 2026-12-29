@@ -100,6 +100,11 @@ export default function Post() {
             <li><strong>25% off:</strong> halve the price, then halve it again</li>
             <li><strong>20% off:</strong> find 10% and double it</li>
           </ul>
+          <p>
+            For more shortcuts like these — including a fast way to estimate a tip and a trick for swapping
+            awkward numbers for easier ones — see our{" "}
+            <Link href="/blog/mental-math-percentage-tricks/">mental math tricks for percentages</Link> guide.
+          </p>
 
           <h2>Comparing two sales</h2>
           <p>

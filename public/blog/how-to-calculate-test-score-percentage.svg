@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="An exam paper marked 38 out of 45 being converted into an 84% grade">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- soft decorative circles -->
+  <circle cx="120" cy="120" r="140" fill="#ffffff" opacity="0.08"/>
+  <circle cx="1500" cy="800" r="200" fill="#ffffff" opacity="0.07"/>
+  <circle cx="1460" cy="140" r="70" fill="#ffffff" opacity="0.10"/>
+
+  <!-- exam paper card -->
+  <g transform="translate(220,150)">
+    <rect x="0" y="0" width="520" height="620" rx="24" fill="url(#card)" opacity="0.98"/>
+    <rect x="0" y="0" width="520" height="620" rx="24" fill="none" stroke="#0f172a" stroke-opacity="0.06" stroke-width="2"/>
+
+    <!-- header line -->
+    <rect x="48" y="56" width="260" height="22" rx="6" fill="#0f172a" opacity="0.85"/>
+    <rect x="48" y="92" width="170" height="14" rx="6" fill="#0f172a" opacity="0.25"/>
+
+    <!-- question lines -->
+    <rect x="48" y="150" width="424" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+    <rect x="48" y="178" width="380" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+    <rect x="48" y="206" width="404" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+
+    <!-- checkmarks column -->
+    <g stroke="#10b981" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M48 262 l10 10 l20 -20"/>
+      <path d="M48 302 l10 10 l20 -20"/>
+      <path d="M48 342 l10 10 l20 -20"/>
+      <path d="M48 382 l10 10 l20 -20"/>
+    </g>
+    <rect x="96" y="256" width="376" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+    <rect x="96" y="296" width="340" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+    <rect x="96" y="336" width="360" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+
+    <!-- red X mark -->
+    <g stroke="#ef4444" stroke-width="7" stroke-linecap="round">
+      <path d="M48 372 l20 20 M68 372 l-20 20"/>
+    </g>
+    <rect x="96" y="376" width="300" height="12" rx="6" fill="#0f172a" opacity="0.12"/>
+
+    <!-- score badge -->
+    <g transform="translate(48,460)">
+      <rect x="0" y="0" width="424" height="110" rx="18" fill="#10b981" opacity="0.08"/>
+      <text x="24" y="47" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#047857">Score</text>
+      <text x="24" y="86" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800" fill="#0f172a">38 / 45</text>
+    </g>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(780,430)" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none">
+    <path d="M0 30 h160"/>
+    <path d="M130 0 l45 30 l-45 30"/>
+  </g>
+
+  <!-- percentage result card -->
+  <g transform="translate(1000,190)">
+    <rect x="0" y="0" width="380" height="500" rx="28" fill="#ffffff" opacity="0.97"/>
+    <rect x="0" y="0" width="380" height="500" rx="28" fill="none" stroke="#0f172a" stroke-opacity="0.06" stroke-width="2"/>
+
+    <text x="190" y="110" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#047857">Your grade</text>
+
+    <circle cx="190" cy="290" r="150" fill="none" stroke="#e2e8f0" stroke-width="22"/>
+    <circle cx="190" cy="290" r="150" fill="none" stroke="#10b981" stroke-width="22" stroke-linecap="round"
+      stroke-dasharray="942.5" stroke-dashoffset="150.8" transform="rotate(-90 190 290)"/>
+
+    <text x="190" y="305" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="800" fill="#0f172a">84%</text>
+
+    <rect x="80" y="420" width="220" height="40" rx="20" fill="#10b981" opacity="0.12"/>
+    <text x="190" y="447" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#047857">Well done!</text>
+  </g>
+</svg>
