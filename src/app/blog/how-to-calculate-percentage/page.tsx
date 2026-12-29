@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { Breadcrumbs, FaqList, JsonLd, QuickAnswer } from "@/components/Blocks";
-import { getBlogPost } from "@/lib/blog";
+import { blogImageSrc, getBlogPost } from "@/lib/blog";
 import { absoluteUrl, author, site } from "@/lib/site";
 
 const post = getBlogPost("how-to-calculate-percentage")!;
@@ -53,7 +53,7 @@ export default function Post() {
 
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
-              src={`/blog/${post.slug}.jpg`}
+              src={blogImageSrc(post)}
               alt={post.title}
               width={1600}
               height={900}
@@ -118,7 +118,12 @@ export default function Post() {
             Doing the math by hand is a useful skill, but when you just need a correct result quickly — for
             homework, a bill, or a work spreadsheet — our free{" "}
             <Link href="/percentage-calculator/">percentage calculator</Link> handles all three of these
-            calculations (plus percentage increase/decrease) instantly, with no sign-up.
+            calculations (plus percentage increase/decrease) instantly, with no sign-up. If you need to convert
+            that percentage into decimal form for a formula or spreadsheet, see our guide on{" "}
+            <Link href="/blog/percent-to-decimal-and-decimal-to-percent/">
+              converting percent to decimal and decimal to percent
+            </Link>
+            .
           </p>
 
           <section>

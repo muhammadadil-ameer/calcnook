@@ -55,6 +55,15 @@ export const blogPosts: BlogPost[] = [
     date: "2026-12-29",
     imageExt: "svg",
   },
+  {
+    slug: "percent-to-decimal-and-decimal-to-percent",
+    title: "Percent to Decimal and Decimal to Percent: Quick Conversion Guide (With Chart)",
+    description:
+      "How to convert a percent to a decimal and a decimal to a percent, with simple formulas, worked examples, a quick-reference conversion chart, and common mistakes to avoid.",
+    excerpt:
+      "The two formulas for switching between percent and decimal form, plus a quick-reference chart for the percentages you'll look up most.",
+    date: "2026-12-29",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
