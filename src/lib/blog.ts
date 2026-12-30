@@ -64,6 +64,15 @@ export const blogPosts: BlogPost[] = [
       "The two formulas for switching between percent and decimal form, plus a quick-reference chart for the percentages you'll look up most.",
     date: "2026-12-29",
   },
+  {
+    slug: "how-to-calculate-profit-margin",
+    title: "How to Calculate Profit Margin (Percentage), With Examples",
+    description:
+      "Learn the profit margin formula, the difference between profit margin and markup, and how to calculate your margin percentage with worked examples.",
+    excerpt:
+      "The profit margin formula every small business and seller needs, plus the one mistake that gets it confused with markup.",
+    date: "2026-12-30",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
