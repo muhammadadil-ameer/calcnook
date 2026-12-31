@@ -171,7 +171,7 @@ export default function HomePage() {
           <div className="grid gap-4 sm:grid-cols-2">
             {[...blogPosts]
               .sort((a, b) => b.date.localeCompare(a.date))
-              .slice(0, 3)
+              .slice(0, 2)
               .map((post) => {
               return (
                 <Link
