@@ -54,7 +54,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={blogImageSrc(post)}
-              alt={post.title}
+              alt="Calculator with a percent sign, showing 20% of 150 equals 30"
               width={1600}
               height={900}
               priority
@@ -124,6 +124,17 @@ export default function Post() {
               converting percent to decimal and decimal to percent
             </Link>
             .
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            Once you&apos;re comfortable with the basic formula, see how it extends to{" "}
+            <Link href="/blog/how-to-calculate-percentage-increase-decrease/">
+              calculating a percentage increase or decrease
+            </Link>{" "}
+            for raises and price changes, or try our{" "}
+            <Link href="/blog/mental-math-percentage-tricks/">mental math tricks for percentages</Link> to work
+            these out in your head.
           </p>
 
           <section>

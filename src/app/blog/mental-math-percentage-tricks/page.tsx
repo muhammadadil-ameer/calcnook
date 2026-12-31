@@ -85,7 +85,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={`/blog/${post.slug}.jpg`}
-              alt={post.title}
+              alt="Lightbulb with a percent sign inside, representing a quick mental math trick for calculating 50% by dividing by 10"
               width={1600}
               height={900}
               priority
@@ -123,6 +123,17 @@ export default function Post() {
             restaurant or a store. When the exact number matters, our free{" "}
             <Link href="/percentage-calculator/">percentage calculator</Link> gives you the precise answer instantly,
             with no sign-up.
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            Want the fundamentals behind these shortcuts? Start with{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>, or
+            see our{" "}
+            <Link href="/blog/percent-to-decimal-and-decimal-to-percent/">
+              percent-to-decimal conversion guide
+            </Link>{" "}
+            for the math these tricks are built on.
           </p>
 
           <section>

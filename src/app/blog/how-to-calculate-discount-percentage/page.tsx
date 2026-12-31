@@ -54,7 +54,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={`/blog/${post.slug}.jpg`}
-              alt={post.title}
+              alt="Sale price tag with a percent-off symbol, showing a $150 item discounted 25%"
               width={1600}
               height={900}
               priority
@@ -116,6 +116,16 @@ export default function Post() {
             To check any discount instantly without doing the arithmetic, our free{" "}
             <Link href="/percentage-calculator/">percentage calculator</Link> gives you the exact amount saved and
             final price the moment you type in the numbers.
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            A discount is a specific case of a broader idea — see{" "}
+            <Link href="/blog/how-to-calculate-percentage-increase-decrease/">
+              how to calculate a percentage increase or decrease
+            </Link>{" "}
+            for the general formula, or start from the basics with{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>.
           </p>
 
           <section>

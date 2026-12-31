@@ -58,7 +58,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={blogImageSrc(post)}
-              alt={post.title}
+              alt="Test paper with checkmarks next to a grade circle showing 84%, converted from a score of 38 out of 45"
               width={1600}
               height={900}
               priority
@@ -231,6 +231,18 @@ export default function Post() {
             <Link href="/percentage-calculator/">percentage calculator</Link> has a dedicated &quot;X is what %
             of Y&quot; tab built for exactly this: enter your score as X and the total marks as Y, and it
             returns the percentage instantly, with no rounding mistakes.
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            This is really the same core formula as{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>,
+            applied to grading. If you need to convert your grade into decimal form for a spreadsheet or GPA
+            calculation, see our{" "}
+            <Link href="/blog/percent-to-decimal-and-decimal-to-percent/">
+              percent-to-decimal conversion guide
+            </Link>
+            .
           </p>
 
           <section>

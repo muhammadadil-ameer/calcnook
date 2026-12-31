@@ -54,7 +54,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={`/blog/${post.slug}.jpg`}
-              alt={post.title}
+              alt="Bar chart with an upward arrow and a percent sign, showing a +25% increase and a -10% decrease"
               width={1600}
               height={900}
               priority
@@ -113,6 +113,17 @@ export default function Post() {
             To skip the manual steps, our free{" "}
             <Link href="/percentage-calculator/">percentage calculator</Link> has a dedicated percentage
             increase/decrease tab — just enter the old and new values for an instant result.
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            If you&apos;re new to percentages, start with{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>. A
+            discount is really just a percentage decrease — see{" "}
+            <Link href="/blog/how-to-calculate-discount-percentage/">how to calculate a discount percentage</Link>{" "}
+            for that specific case. And if you&apos;re comparing two values without a clear before/after, you may
+            actually want{" "}
+            <Link href="/blog/how-to-calculate-percentage-difference/">percentage difference</Link> instead.
           </p>
 
           <section>

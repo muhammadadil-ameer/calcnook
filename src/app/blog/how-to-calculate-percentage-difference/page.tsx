@@ -62,7 +62,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={blogImageSrc(post)}
-              alt={post.title}
+              alt="Two overlapping circles with a percent sign and bar chart, showing a 19.4% difference between the values 70 and 85"
               width={1600}
               height={900}
               priority
@@ -238,6 +238,15 @@ export default function Post() {
               percentage increase or decrease guide
             </Link>{" "}
             instead — it covers the formula that applies when order does matter.
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            New to percentages generally? Start with{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>. And
+            if you&apos;re comparing business numbers specifically, our{" "}
+            <Link href="/blog/how-to-calculate-profit-margin/">profit margin guide</Link> covers a very similar
+            mix-up with markup.
           </p>
 
           <section>

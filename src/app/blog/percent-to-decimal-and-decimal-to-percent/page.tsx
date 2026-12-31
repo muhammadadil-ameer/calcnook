@@ -77,7 +77,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={blogImageSrc(post)}
-              alt={post.title}
+              alt="Percent sign with an arrow pointing to the decimal 0.25, illustrating the percent-to-decimal conversion"
               width={1600}
               height={900}
               priority
@@ -290,6 +290,15 @@ export default function Post() {
             instantly. You might also find our guide on{" "}
             <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link> useful
             for the next step.
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            This conversion comes up constantly in business math — see how it&apos;s used in{" "}
+            <Link href="/blog/how-to-calculate-profit-margin/">calculating profit margin</Link>. It&apos;s also
+            handy for turning a{" "}
+            <Link href="/blog/how-to-calculate-test-score-percentage/">test score into a decimal grade</Link>{" "}
+            for a transcript or GPA calculation.
           </p>
 
           <section>

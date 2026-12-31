@@ -62,7 +62,7 @@ export default function Post() {
           <div className="mb-8 overflow-hidden rounded-2xl">
             <Image
               src={blogImageSrc(post)}
-              alt={post.title}
+              alt="Dollar sign with a rising bar chart and percent sign, representing a 25% profit margin on $500 of sales"
               width={1600}
               height={900}
               priority
@@ -244,6 +244,15 @@ export default function Post() {
               converting percent to decimal and decimal to percent
             </Link>
             .
+          </p>
+
+          <h2>Related guides</h2>
+          <p>
+            Margin confuses people in the same way as{" "}
+            <Link href="/blog/how-to-calculate-percentage-difference/">percentage difference</Link> does — both
+            involve picking the right number to divide by. And if you&apos;re new to percentages generally, start
+            with{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>.
           </p>
 
           <section>
