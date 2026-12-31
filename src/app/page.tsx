@@ -169,7 +169,10 @@ export default function HomePage() {
             id="blog"
           />
           <div className="grid gap-4 sm:grid-cols-2">
-            {blogPosts.map((post) => {
+            {[...blogPosts]
+              .sort((a, b) => b.date.localeCompare(a.date))
+              .slice(0, 3)
+              .map((post) => {
               return (
                 <Link
                   key={post.slug}
