@@ -73,6 +73,15 @@ export const blogPosts: BlogPost[] = [
       "The profit margin formula every small business and seller needs, plus the one mistake that gets it confused with markup.",
     date: "2026-12-30",
   },
+  {
+    slug: "how-to-calculate-percentage-difference",
+    title: "How to Calculate Percentage Difference (With Formula & Examples)",
+    description:
+      "Learn the percentage difference formula, see step-by-step worked examples, and find out exactly how percentage difference is different from percentage change.",
+    excerpt:
+      "The percentage difference formula explained simply, plus the one mix-up with percentage change almost everyone makes.",
+    date: "2026-12-31",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
