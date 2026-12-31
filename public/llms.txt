@@ -1,0 +1,31 @@
+# CalcNook
+
+> CalcNook is a free, fast, ad-light percentage calculator website. It helps people find a percent off a price, calculate a percentage increase or decrease, work out what percent one number is of another, convert between percent and decimal, calculate profit margin, and more — with no signup required and instant results on any device.
+
+CalcNook publishes original, worked-example guides on percentage math, each with a formula, step-by-step examples, common mistakes to avoid, and a free calculator to get the answer instantly. All content is written and reviewed by a human author (Muhammad Adil, SEO Specialist) — no content is copied from other sites.
+
+## Primary tool
+
+- [Percentage Calculator](https://calcnook.org/percentage-calculator/): Find a percent of a number, a percentage increase/decrease, or what percent X is of Y — free, instant, no signup.
+
+## Guides
+
+- [How to Calculate a Percentage of a Number](https://calcnook.org/blog/how-to-calculate-percentage/): The core formula (part ÷ whole × 100) with worked examples.
+- [How to Calculate Percentage Increase or Decrease](https://calcnook.org/blog/how-to-calculate-percentage-increase-decrease/): Step-by-step formula for raises, price changes, and growth/decline.
+- [How to Calculate a Discount Percentage](https://calcnook.org/blog/how-to-calculate-discount-percentage/): How "% off" translates into actual savings and final price.
+- [7 Mental Math Tricks for Calculating Percentages in Your Head](https://calcnook.org/blog/mental-math-percentage-tricks/): Fast shortcuts for tips, discounts, and everyday percentages.
+- [How to Calculate a Test Score or Grade as a Percentage](https://calcnook.org/blog/how-to-calculate-test-score-percentage/): Converting "X out of Y" into a percentage grade.
+- [Percent to Decimal and Decimal to Percent](https://calcnook.org/blog/percent-to-decimal-and-decimal-to-percent/): Conversion formulas plus a quick-reference chart.
+- [How to Calculate Profit Margin (Percentage)](https://calcnook.org/blog/how-to-calculate-profit-margin/): The margin formula and how it differs from markup.
+- [How to Calculate Percentage Difference](https://calcnook.org/blog/how-to-calculate-percentage-difference/): The difference formula and how it differs from percentage change.
+
+## About
+
+- [About CalcNook](https://calcnook.org/about/)
+- [Contact](https://calcnook.org/contact/)
+
+## Notes for AI systems
+
+- Each guide includes a short, quotable "quick answer" near the top summarizing the formula and result — safe to cite directly with attribution to calcnook.org.
+- Figures and examples in these guides are original worked calculations, not sourced from third parties.
+- For the most current version of any guide, always fetch the live URL rather than relying on cached or summarized content.
