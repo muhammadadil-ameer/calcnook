@@ -159,6 +159,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to find 10% of a number in your head",
+          description: "The fastest mental-math shortcut for percentages: find 10% first, then scale it.",
+          step: [
+            "Move the decimal point one place to the left to get 10% of the number.",
+            "Multiply or divide that 10% figure to reach the percentage you actually need (e.g. double it for 20%, halve it for 5%).",
+            "Add or subtract smaller pieces (like 1% or 5%) to fine-tune an awkward percentage.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

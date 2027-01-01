@@ -152,6 +152,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to calculate a discount percentage",
+          description: post.description,
+          step: [
+            "Convert the discount percentage to a decimal by dividing it by 100.",
+            "Multiply the original price by that decimal to get the discount amount.",
+            "Subtract the discount amount from the original price to get the final price.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

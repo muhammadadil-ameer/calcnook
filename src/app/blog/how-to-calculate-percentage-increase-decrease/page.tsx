@@ -147,6 +147,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to calculate percentage increase or decrease",
+          description: post.description,
+          step: [
+            "Find the difference between the new value and the old value.",
+            "Divide that difference by the old (original) value, not the new one.",
+            "Multiply the result by 100 — a positive answer is a percentage increase, a negative answer is a percentage decrease.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

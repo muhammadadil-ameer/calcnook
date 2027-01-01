@@ -322,6 +322,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to convert a percent to a decimal and a decimal to a percent",
+          description: post.description,
+          step: [
+            "To convert a percent to a decimal, remove the % sign and divide the number by 100.",
+            "To convert a decimal to a percent, multiply the number by 100 and add a % sign.",
+            "Double-check by converting your answer back the other way — you should land on the original number.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

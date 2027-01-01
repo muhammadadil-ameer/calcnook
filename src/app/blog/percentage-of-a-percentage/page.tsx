@@ -256,6 +256,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to calculate a percentage of a percentage",
+          description: post.description,
+          step: [
+            "Convert both percentages to decimals by dividing each by 100.",
+            "Multiply the two decimals together.",
+            "Multiply the result by 100 to convert it back to a percentage.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

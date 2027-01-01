@@ -270,6 +270,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to calculate percentage difference",
+          description: post.description,
+          step: [
+            "Find the gap between the two numbers by subtracting the smaller from the larger.",
+            "Find the average of the two numbers by adding them and dividing by 2.",
+            "Divide the gap by the average, then multiply by 100.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

@@ -276,6 +276,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to calculate profit margin",
+          description: post.description,
+          step: [
+            "Subtract your costs from your revenue to find your profit.",
+            "Divide that profit by the revenue (the selling price, not the cost).",
+            "Multiply the result by 100 to express it as a percentage.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }

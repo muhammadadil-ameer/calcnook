@@ -3,7 +3,7 @@ import Script from "next/script";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
 import { JsonLd } from "@/components/Blocks";
-import { site } from "@/lib/site";
+import { author, site } from "@/lib/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -75,6 +75,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 url: `${site.url}/`,
                 email: site.email,
                 logo: `${site.url}/logo.svg`,
+                founder: { "@id": `${site.url}/#person-muhammad-adil` },
+              },
+              {
+                "@type": "Person",
+                "@id": `${site.url}/#person-muhammad-adil`,
+                name: author.name,
+                jobTitle: author.jobTitle,
+                url: author.sameAs,
+                sameAs: author.sameAs,
+                worksFor: { "@id": `${site.url}/#organization` },
               },
             ],
           }}

@@ -266,6 +266,26 @@ export default function Post() {
           mainEntityOfPage: absoluteUrl(PATH),
         }}
       />
+
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          name: "How to calculate a test score as a percentage",
+          description: post.description,
+          step: [
+            "Divide the score you got by the total possible marks.",
+            "Multiply the result by 100 to express it as a percentage.",
+            "Round to one or two decimal places if your school or exam requires it.",
+          ].map((text, i) => ({
+            "@type": "HowToStep",
+            position: i + 1,
+            name: text.replace(/[.:][\s\S]*$/, "").slice(0, 70),
+            text,
+            url: `${absoluteUrl(PATH)}#how-to`,
+          })),
+        }}
+      />
     </>
   );
 }
