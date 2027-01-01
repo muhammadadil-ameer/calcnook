@@ -243,8 +243,10 @@ export default function Post() {
           <h2>Related guides</h2>
           <p>
             New to percentages generally? Start with{" "}
-            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>. And
-            if you&apos;re comparing business numbers specifically, our{" "}
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>. If you
+            do have a clear old and new value, you actually want{" "}
+            <Link href="/blog/how-to-calculate-percentage-change/">the percentage change formula</Link> instead.
+            And if you&apos;re comparing business numbers specifically, our{" "}
             <Link href="/blog/how-to-calculate-profit-margin/">profit margin guide</Link> covers a very similar
             mix-up with markup.
           </p>

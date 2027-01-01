@@ -91,6 +91,15 @@ export const blogPosts: BlogPost[] = [
       "Why you can't just add two percentages together, and the simple multiply-the-decimals method that actually works.",
     date: "2027-01-01",
   },
+  {
+    slug: "how-to-calculate-percentage-change",
+    title: "Percentage Change Formula: How to Calculate It (With Examples)",
+    description:
+      "Learn the percentage change formula step by step, with worked examples for stock prices, population, and sales — plus how it's different from percentage increase/decrease and percentage difference.",
+    excerpt:
+      "The one signed formula behind every percentage change question, and how it differs from percentage increase, decrease, and difference.",
+    date: "2027-01-02",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

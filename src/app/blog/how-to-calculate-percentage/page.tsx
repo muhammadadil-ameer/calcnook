@@ -135,7 +135,9 @@ export default function Post() {
             for raises and price changes, or try our{" "}
             <Link href="/blog/mental-math-percentage-tricks/">mental math tricks for percentages</Link> to work
             these out in your head. If you need to apply one percentage on top of another, see{" "}
-            <Link href="/blog/percentage-of-a-percentage/">how to calculate a percentage of a percentage</Link>.
+            <Link href="/blog/percentage-of-a-percentage/">how to calculate a percentage of a percentage</Link>. And
+            if you&apos;re comparing an old value to a new one, see the{" "}
+            <Link href="/blog/how-to-calculate-percentage-change/">percentage change formula</Link>.
           </p>
 
           <section>

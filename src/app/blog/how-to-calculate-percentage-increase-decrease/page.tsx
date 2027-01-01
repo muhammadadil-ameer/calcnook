@@ -121,8 +121,10 @@ export default function Post() {
             <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>. A
             discount is really just a percentage decrease — see{" "}
             <Link href="/blog/how-to-calculate-discount-percentage/">how to calculate a discount percentage</Link>{" "}
-            for that specific case. And if you&apos;re comparing two values without a clear before/after, you may
-            actually want{" "}
+            for that specific case. For the general, signed version of this same formula — and how it differs from
+            percentage points — see{" "}
+            <Link href="/blog/how-to-calculate-percentage-change/">the percentage change formula</Link>. And if
+            you&apos;re comparing two values without a clear before/after, you may actually want{" "}
             <Link href="/blog/how-to-calculate-percentage-difference/">percentage difference</Link> instead.
           </p>
 
