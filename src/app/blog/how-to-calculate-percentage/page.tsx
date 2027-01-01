@@ -134,7 +134,8 @@ export default function Post() {
             </Link>{" "}
             for raises and price changes, or try our{" "}
             <Link href="/blog/mental-math-percentage-tricks/">mental math tricks for percentages</Link> to work
-            these out in your head.
+            these out in your head. If you need to apply one percentage on top of another, see{" "}
+            <Link href="/blog/percentage-of-a-percentage/">how to calculate a percentage of a percentage</Link>.
           </p>
 
           <section>

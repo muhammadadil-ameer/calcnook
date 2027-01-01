@@ -133,7 +133,9 @@ export default function Post() {
             <Link href="/blog/percent-to-decimal-and-decimal-to-percent/">
               percent-to-decimal conversion guide
             </Link>{" "}
-            for the math these tricks are built on.
+            for the math these tricks are built on. And if you&apos;ve ever had to stack two discounts or
+            commissions, see{" "}
+            <Link href="/blog/percentage-of-a-percentage/">how to calculate a percentage of a percentage</Link>.
           </p>
 
           <section>

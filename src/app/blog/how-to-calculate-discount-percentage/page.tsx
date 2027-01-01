@@ -125,7 +125,10 @@ export default function Post() {
               how to calculate a percentage increase or decrease
             </Link>{" "}
             for the general formula, or start from the basics with{" "}
-            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>.
+            <Link href="/blog/how-to-calculate-percentage/">how to calculate a percentage of a number</Link>. And if
+            you&apos;re stacking two discounts on the same item, see{" "}
+            <Link href="/blog/percentage-of-a-percentage/">how to calculate a percentage of a percentage</Link> —
+            it&apos;s never as simple as adding them together.
           </p>
 
           <section>

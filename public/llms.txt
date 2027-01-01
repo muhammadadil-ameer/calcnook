@@ -18,6 +18,7 @@ CalcNook publishes original, worked-example guides on percentage math, each with
 - [Percent to Decimal and Decimal to Percent](https://calcnook.org/blog/percent-to-decimal-and-decimal-to-percent/): Conversion formulas plus a quick-reference chart.
 - [How to Calculate Profit Margin (Percentage)](https://calcnook.org/blog/how-to-calculate-profit-margin/): The margin formula and how it differs from markup.
 - [How to Calculate Percentage Difference](https://calcnook.org/blog/how-to-calculate-percentage-difference/): The difference formula and how it differs from percentage change.
+- [How to Calculate a Percentage of a Percentage](https://calcnook.org/blog/percentage-of-a-percentage/): Why you multiply (not add) stacked percentages, with examples for discounts, commissions, and grades.
 
 ## About
 

@@ -82,6 +82,15 @@ export const blogPosts: BlogPost[] = [
       "The percentage difference formula explained simply, plus the one mix-up with percentage change almost everyone makes.",
     date: "2026-12-31",
   },
+  {
+    slug: "percentage-of-a-percentage",
+    title: "How to Calculate a Percentage of a Percentage (With Examples)",
+    description:
+      "Learn how to calculate a percentage of a percentage step by step, with worked examples for stacked discounts, taxes, and commissions — and the common mistake of adding percentages instead of multiplying them.",
+    excerpt:
+      "Why you can't just add two percentages together, and the simple multiply-the-decimals method that actually works.",
+    date: "2027-01-01",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
