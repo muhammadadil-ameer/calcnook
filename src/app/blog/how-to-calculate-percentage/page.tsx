@@ -137,7 +137,9 @@ export default function Post() {
             these out in your head. If you need to apply one percentage on top of another, see{" "}
             <Link href="/blog/percentage-of-a-percentage/">how to calculate a percentage of a percentage</Link>. And
             if you&apos;re comparing an old value to a new one, see the{" "}
-            <Link href="/blog/how-to-calculate-percentage-change/">percentage change formula</Link>.
+            <Link href="/blog/how-to-calculate-percentage-change/">percentage change formula</Link>. Working in a
+            spreadsheet? See{" "}
+            <Link href="/blog/percentage-formula-in-excel/">how to calculate percentages in Excel</Link>.
           </p>
 
           <section>

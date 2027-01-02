@@ -100,6 +100,15 @@ export const blogPosts: BlogPost[] = [
       "The one signed formula behind every percentage change question, and how it differs from percentage increase, decrease, and difference.",
     date: "2027-01-02",
   },
+  {
+    slug: "percentage-formula-in-excel",
+    title: "How to Calculate Percentage in Excel (Formulas + Examples)",
+    description:
+      "Every Excel percentage formula you actually need — percentage of a number, percentage of total, percentage increase/decrease, and the #1 mistake that doubles your result.",
+    excerpt:
+      "The exact Excel formulas for percentages, and why your result is sometimes 100x too big.",
+    date: "2027-01-02",
+  },
 ];
 
 export function getBlogPost(slug: string): BlogPost | undefined {

@@ -242,7 +242,8 @@ export default function Post() {
             <Link href="/blog/percent-to-decimal-and-decimal-to-percent/">
               percent-to-decimal conversion guide
             </Link>
-            .
+            . Grading a whole class in a spreadsheet? See{" "}
+            <Link href="/blog/percentage-formula-in-excel/">how to calculate percentages in Excel</Link>.
           </p>
 
           <section>

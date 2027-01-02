@@ -20,6 +20,7 @@ CalcNook publishes original, worked-example guides on percentage math, each with
 - [How to Calculate Percentage Difference](https://calcnook.org/blog/how-to-calculate-percentage-difference/): The difference formula and how it differs from percentage change.
 - [How to Calculate a Percentage of a Percentage](https://calcnook.org/blog/percentage-of-a-percentage/): Why you multiply (not add) stacked percentages, with examples for discounts, commissions, and grades.
 - [Percentage Change Formula](https://calcnook.org/blog/how-to-calculate-percentage-change/): The signed (new − old) ÷ old × 100 formula, and how it differs from percentage increase/decrease, percentage difference, and percentage points.
+- [How to Calculate Percentage in Excel](https://calcnook.org/blog/percentage-formula-in-excel/): Excel formulas for percentage of a number, percentage change, percentage of total, and the formatting mistake that inflates results 100x.
 
 ## About
 
